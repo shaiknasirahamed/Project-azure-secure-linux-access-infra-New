@@ -7,7 +7,7 @@ variable "project_name" {
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "eastus"
+  default     = "westus2"
 }
 
 variable "vnet_address_space" {
@@ -36,4 +36,14 @@ variable "tags" {
     project = "azure-secure-linux-access"
   }
 }
+variable "resource_group_name" {
+  type    = string
+  default = "rg-az-secure-linux"
+}
+variable "ssh_public_key" {
+  type = string
+}
 
+variable "aad_user_object_id" {
+  type = string
+}
